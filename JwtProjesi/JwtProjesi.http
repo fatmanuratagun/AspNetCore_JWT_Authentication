@@ -1,0 +1,6 @@
+@JwtProjesi_HostAddress = http://localhost:5013
+
+GET {{JwtProjesi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
